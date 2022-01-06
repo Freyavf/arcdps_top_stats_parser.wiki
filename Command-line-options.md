@@ -2,7 +2,7 @@ I expect that the default values are suitable for most users. I still added a fe
 
 * ```-f <input_filetype>```: Change the input filetype. Currently supported are "xml" and "json", the default is json. 
 * ````-o <output_file>```: Change the file where the output is written to as txt file to <output_file>. Should be a .txt file. By default, it is written in the input folder in the file top_stats_(detailed/overview).txt.
-*````-x <xls_output_file>```: Change the file where the output is written to as xls file to <xls_output_file>. Should be a .xls file. By default, it is written in the input folder in the file top_stats_(detailed/overview).xls.
-*````-j <json_output_file>```: Change the file where the output is written to as json file to <output_file>. Should be a .json file. By default, it is written in the input folder in the file top_stats_(detailed/overview).json.
-*````-l <log_file>```: Change the log file to <log_file>. Should be a .txt file. By default, it is written in the input folder in the file log_(detailed/overview).txt.
-*````-c <config>```: Change the file where the configuration is read from to parser_configs/<config>.py. Should be a .py file located in the repository folder under parser_configs. Leave out the folder name and the .py extension in the script call. By default, the config file parser_configs/parser_config_(detailed/overview).py is used.
+* ````-x <xls_output_file>```: Change the file where the output is written to as xls file to <xls_output_file>. Should be a .xls file. By default, it is written in the input folder in the file top_stats_(detailed/overview).xls.
+* ````-j <json_output_file>```: Change the file where the output is written to as json file to <output_file>. Should be a .json file. By default, it is written in the input folder in the file top_stats_(detailed/overview).json.
+* ````-l <log_file>```: Change the log file to <log_file>. Should be a .txt file. By default, it is written in the input folder in the file log_(detailed/overview).txt.
+* ````-c <config>```: Change the file where the configuration is read from to parser_configs/<config>.py. Should be a .py file located in the repository folder under parser_configs. Leave out the folder name and the .py extension in the script call. By default, the config file parser_configs/parser_config_(detailed/overview).py is used.
