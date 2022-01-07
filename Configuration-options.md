@@ -15,7 +15,7 @@ These settings are available:
   - 'barrier': target barrier (only barrier generation on squad)
   - 'dmg_taken': all damage taken
   - 'deaths': deaths of this player
-  - 'kills': kills this player did
+  - 'kills': kills
 - num_players_listed: Maximum number of players listed for each stat in the consistency and total awards (dictionary).
 - num_players_considered_top: Number of players considered "top" in each fight (dictionary).
 - percentage_of_top_for_consistent: Based on the total value that the top consistent player reached. Defines the percentage of this value that has to be achieved to be able to get a consistency award.
