@@ -1,6 +1,6 @@
 Welcome to the arcdps_top_stats_parser wiki!
 
-For some general notes on how it works, please check out the ![README](https://github.com/Freyavf/arcdps_top_stats_parser/blob/main/README.md) on the front page of the repo. For more details, browse the wiki :)
+For some general notes on how it works, please check out the ![Readme](https://github.com/Freyavf/arcdps_top_stats_parser) on the front page of the repo. For more details, browse the wiki :)
 
 If you find this tool helpful, you can make a donation to support it: [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?hosted_button_id=C5CSPXYHBGR2U) 
 
