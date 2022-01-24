@@ -1,7 +1,7 @@
 If needed, you can create your own config file to change how the top stats are computed. The easiest way is to copy one of the existing config files located in ```parser_configs/``` and adjust it to your needs. It is important that you put it in the folder ```parser_configs/``` again and it has the file extension ```.py```. For the current default settings for the ```parse_top_stats_(overview/detailed).py``` scripts, check out the config files ![parser_configs/parser_config_overview.py](https://github.com/Freyavf/arcdps_top_stats_parser/blob/main/parser_configs/parser_config_overview.py) and ![parser_configs/parser_config_detailed.py](https://github.com/Freyavf/arcdps_top_stats_parser/blob/main/parser_configs/parser_config_detailed.py).
 
 These settings are available:
-- stats_to_compute: List of stats you are interested in. The full list of currently supported stats is ```['dmg', 'rips', 'cleanses', 'heal', 'dist', 'stab', 'prot', 'aegis', 'might', 'fury', 'barrier', 'dmg_taken', 'deaths', 'kills']```. You can use any subset of this in any order you like. They correspond to:
+- stats_to_compute: List of stats you are interested in. The full list of currently supported stats is ```['dmg', 'rips', 'cleanses', 'heal', 'dist', 'stab', 'prot', 'aegis', 'might', 'fury', 'barrier', 'dmg_taken', 'deaths']```. You can use any subset of this in any order you like. They correspond to:
   - 'dmg': all damage
   - 'rips': boon strips
   - 'cleanses': condition cleanses
@@ -15,7 +15,6 @@ These settings are available:
   - 'barrier': target barrier (only barrier generation on squad)
   - 'dmg_taken': all damage taken
   - 'deaths': deaths of this player
-  - 'kills': kills
 - num_players_listed: Maximum number of players listed for each stat in the consistency and total awards (dictionary).
 - num_players_considered_top: Number of players considered "top" in each fight (dictionary).
 - percentage_of_top_for_consistent: Based on the total value that the top consistent player reached. Defines the percentage of this value that has to be achieved to be able to get a consistency award.
