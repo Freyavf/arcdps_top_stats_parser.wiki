@@ -1,6 +1,5 @@
-I expect that the default values are suitable for most users. I still added a few command line options in case anyone wants to be able to easily change the default behaviour. These options are available for all provided scripts: 
+I expect that the default values are suitable for most users in a wvw setting. I still added a few command line options in case anyone wants to be able to easily change the default behaviour. These options are available for all provided scripts: 
 
-* ```-f <input_filetype>```: Change the input filetype. Currently supported are "xml" and "json", the default is json. 
 * ```-o <output_file>```: Change the file where the output is written to as txt file to ```<output_file>```. Should be a .txt file. By default, it is written in the input folder in the file ```top_stats_(detailed/overview).txt```.
 * ```-x <xls_output_file>```: Change the file where the output is written to as xls file to ```<xls_output_file>```. Should be a .xls file. By default, it is written in the input folder in the file ```top_stats_(detailed/overview).xls```.
 * ```-j <json_output_file>```: Change the file where the output is written to as json file to ```<output_file>```. Should be a .json file. By default, it is written in the input folder in the file top_stats_(detailed/overview).json.
