@@ -13,7 +13,7 @@ These settings are available:
   - 'might': might (generation squad)
   - 'fury': fury (generation squad)
   - 'barrier': target barrier (only barrier generation on squad)
-  - 'dmg_taken': all damage taken
+  - 'dmg_taken': all damage taken, including damage absorbed by barrier
   - 'deaths': deaths of this player
 - num_players_listed: Maximum number of players listed for each stat in the consistency and total awards (dictionary).
 - num_players_considered_top: Number of players considered "top" in each fight (dictionary).
