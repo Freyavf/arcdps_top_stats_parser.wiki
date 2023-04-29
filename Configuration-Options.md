@@ -2,16 +2,16 @@ If needed, you can create your own config file to change how the top stats are c
 
 These settings are available:
 - stats_to_compute: List of stats you are interested in. The full list of currently supported stats is 
-  ``` ['dmg', 'dmg_total', 'dmg_players', 'dmg_other',
-'rips', 'cleanses', 'heal', 'heal_total',
-'heal_players', 'heal_other', 'dist', 'stab',
-'prot', 'aegis', 'regen', 'heal_from_regen',
-'hits_from_regen', 'might', 'fury', 'quick',
-'alac', 'speed', 'barrier', 'dmg_taken',
-'dmg_taken_total', 'dmg_taken_hp_lost',
-'dmg_taken_absorbed', 'deaths', 'stripped',
-'big_boomer', 'explosive_temper', 'explosive_entrance',
-'med_kit']```. 
+  ```['dmg', 'dmg_total', 'dmg_players', 'dmg_other',
+                    'rips', 'cleanses', 'heal', 'heal_total',
+                    'heal_players', 'heal_other', 'dist', 'stab',
+                    'prot', 'aegis', 'regen', 'heal_from_regen',
+                    'hits_from_regen', 'might', 'fury', 'quick',
+                    'alac', 'speed', 'barrier', 'dmg_taken',
+                    'dmg_taken_total', 'dmg_taken_hp_lost',
+                    'dmg_taken_absorbed', 'deaths', 'stripped',
+                    'big_boomer', 'explosive_temper', 'explosive_entrance',
+                    'med_kit']```. 
 You can use any subset of this in any order you like. They correspond to:
   - 'dmg' = 'dmg_total': all damage
   - 'rips': boon strips
