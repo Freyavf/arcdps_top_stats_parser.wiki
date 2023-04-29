@@ -1,8 +1,19 @@
 If needed, you can create your own config file to change how the top stats are computed. The easiest way is to copy one of the existing config files located in ```parser_configs/``` and adjust it to your needs. It is important that you put it in the folder ```parser_configs/``` again and it has the file extension ```.py```. For the current default settings for the ```parse_top_stats_(overview/detailed).py``` scripts, check out the config files ![parser_configs/parser_config_overview.py](https://github.com/Freyavf/arcdps_top_stats_parser/blob/main/parser_configs/parser_config_overview.py) and ![parser_configs/parser_config_detailed.py](https://github.com/Freyavf/arcdps_top_stats_parser/blob/main/parser_configs/parser_config_detailed.py).
 
 These settings are available:
-- stats_to_compute: List of stats you are interested in. The full list of currently supported stats is ```['dmg', 'rips', 'cleanses', 'heal', 'dist', 'stab', 'prot', 'aegis', 'might', 'fury', 'barrier', 'dmg_taken', 'deaths']```. You can use any subset of this in any order you like. They correspond to:
-  - 'dmg': all damage
+- stats_to_compute: List of stats you are interested in. The full list of currently supported stats is 
+  ```['dmg', 'dmg_total', 'dmg_players', 'dmg_other',
+                    'rips', 'cleanses', 'heal', 'heal_total',
+                    'heal_players', 'heal_other', 'dist', 'stab',
+                    'prot', 'aegis', 'regen', 'heal_from_regen',
+                    'hits_from_regen', 'might', 'fury', 'quick',
+                    'alac', 'speed', 'barrier', 'dmg_taken',
+                    'dmg_taken_total', 'dmg_taken_hp_lost',
+                    'dmg_taken_absorbed', 'deaths', 'stripped',
+                    'big_boomer', 'explosive_temper', 'explosive_entrance',
+                    'med_kit']```. 
+You can use any subset of this in any order you like. They correspond to:
+  - 'dmg' = 'dmg_total': all damage
   - 'rips': boon strips
   - 'cleanses': condition cleanses
   - 'heal': target healing (only on squad)
