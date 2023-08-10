@@ -15,8 +15,15 @@ These settings are available:
   - 'barrier': target barrier (only barrier generation on squad)
   - 'dmg_taken': all damage taken, including damage absorbed by barrier
   - 'deaths': deaths of this player
-- num_players_listed: Maximum number of players listed for each stat in the consistency and total awards (dictionary).
-- num_players_considered_top: Number of players considered "top" in each fight (dictionary).
+- num_players_listed_default: Maximum number of players listed for each stat in the consistency and total awards.
+- num_players_listed: Can be used to override the num_players_listed_default value for specific stats (dictionary).
+- num_players_considered_top_default: Number of players considered "top" in each fight.
+- num_players_considered_top: Can be used to override the num_players_considered_top_default value for specific stats (dictionary).
+- duration_for_averages_default: The time frame that should be used for computing average stats. Can be set to either of 
+    - 'total': Overall fight duration
+    - 'in_combat': Time spent in combat, i.e. from the first time a player dealt damage or got damage until he died, then again from the first time he dealt/received damage, etc.
+    - 'not_running_back': Time during which the player was reasonably close to the commander tag, usually from the beginning of the fight until either the player or the commander died
+    - 'active': Time the player was not dead
 - percentage_of_top_for_consistent: Based on the total value that the top consistent player reached. Defines the percentage of this value that has to be achieved to be able to get a consistency award.
 - percentage_of_top_for_total: Based on the total value that the top total player reached. Defines the percentage of this value that has to be achieved to be able to get a total award.
 - percentage_of_top_for_percentage: Based on the percentage of times the top percentage player achieved top stats in relation to the number of fights they were present. Defines the percentage of this value that has to be achieved in number of top stats achieved divided by number of fights a player was present.
